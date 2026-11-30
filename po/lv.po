@@ -70,7 +70,7 @@ msgstr "Baterija"
 
 #: ../panel-plugin/battery.c:988
 msgid "Select file"
-msgstr "Izvēlieties failu"
+msgstr "Izvēlieties datni"
 
 #: ../panel-plugin/battery.c:1029
 msgid "Select command"

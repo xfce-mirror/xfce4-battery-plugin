@@ -23,7 +23,7 @@ msgstr "(Nulla pīla, FA adest)"
 
 #: ../panel-plugin/battery.c:346
 msgid "(Charging from AC)"
-msgstr "(FA accumulātrum onerātur)"
+msgstr "Pīla ex FA onerātur"
 
 #: ../panel-plugin/battery.c:346
 msgid "(AC on-line)"
@@ -32,17 +32,17 @@ msgstr "(FA adest)"
 #: ../panel-plugin/battery.c:356
 #, c-format
 msgid "%d%% (%02d:%02d) remaining"
-msgstr "%d%% (%02d:%02d) reliquus"
+msgstr "%d%% (%02d:%02d) restat"
 
 #: ../panel-plugin/battery.c:358
 #, c-format
 msgid "%02d:%02d remaining"
-msgstr "%02d:%02d reliquus"
+msgstr "%02d:%02d restat"
 
 #: ../panel-plugin/battery.c:360
 #, c-format
 msgid "%d%% remaining"
-msgstr "%d%% reliquus"
+msgstr "%d%% restat"
 
 #: ../panel-plugin/battery.c:362
 #, c-format
@@ -71,7 +71,7 @@ msgstr "Sēlige plicam"
 
 #: ../panel-plugin/battery.c:1029
 msgid "Select command"
-msgstr "Ēlige mandātum"
+msgstr "Sēlige mandātum"
 
 #: ../panel-plugin/battery.c:1082
 #, c-format
@@ -80,7 +80,7 @@ msgstr "URL sequēns aperīrī nōn potest: %s"
 
 #: ../panel-plugin/battery.c:1114 ../panel-plugin/battery.desktop.in.h:1
 msgid "Battery Monitor"
-msgstr "Mōnitor pīlae"
+msgstr "Monitor pīlae"
 
 #: ../panel-plugin/battery.c:1117
 msgid "_Close"
@@ -96,15 +96,15 @@ msgstr "FA adest:"
 
 #: ../panel-plugin/battery.c:1157
 msgid "Battery high:"
-msgstr "Pīla plēna:"
+msgstr "Pīla satis onerāta:"
 
 #: ../panel-plugin/battery.c:1171
 msgid "Battery low:"
-msgstr "Pīla paene vacua:"
+msgstr "Pīla parum vacua:"
 
 #: ../panel-plugin/battery.c:1185
 msgid "Battery critical:"
-msgstr "Pīla valdē exhaurītur:"
+msgstr "Pīla paene vacua:"
 
 #: ../panel-plugin/battery.c:1196
 msgid "Bar _colors"
@@ -124,7 +124,7 @@ msgstr "Nihil age"
 
 #: ../panel-plugin/battery.c:1232 ../panel-plugin/battery.c:1280
 msgid "Display a warning message"
-msgstr "Monstrā nūntium monitōrium"
+msgstr "Ostende monitum"
 
 #: ../panel-plugin/battery.c:1233 ../panel-plugin/battery.c:1281
 msgid "Run command"
@@ -148,31 +148,31 @@ msgstr "Actiō in discrīmine pīlae:"
 
 #: ../panel-plugin/battery.c:1302
 msgid "Levels and _actions"
-msgstr "Gradūs et actiōnēs"
+msgstr "Gradūs et _actiōnēs"
 
 #: ../panel-plugin/battery.c:1315
 msgid "Display label"
-msgstr "Monstrā īnscrīptiōnem"
+msgstr "Ostende īnscrīptiōnem"
 
 #: ../panel-plugin/battery.c:1318
 msgid "Display icon"
-msgstr "Monstrā īconem"
+msgstr "Ostende īconem"
 
 #: ../panel-plugin/battery.c:1321
 msgid "Display bar"
-msgstr "Monstrā virgam"
+msgstr "Ostende virgam"
 
 #: ../panel-plugin/battery.c:1324
 msgid "Display percentage"
-msgstr "Monstrā centēsimam partem"
+msgstr "Ostende centēsimam partem"
 
 #: ../panel-plugin/battery.c:1327
 msgid "Display time"
-msgstr "Monstrā tempus"
+msgstr "Ostende tempus"
 
 #: ../panel-plugin/battery.c:1330
 msgid "Display power"
-msgstr "Monstrā statum ēlectricum"
+msgstr "Ostende statum ēlectricum"
 
 #: ../panel-plugin/battery.c:1333
 msgid "Hide time/percentage when full"
@@ -180,16 +180,16 @@ msgstr "Cēlā tempus/centēsimam partem, cum pīla plēna est"
 
 #: ../panel-plugin/battery.c:1336
 msgid "Display percentage in tooltip"
-msgstr "Monstrā centēsimam partem in suggestū"
+msgstr "Ostende centēsimam partem in suggestū"
 
 #: ../panel-plugin/battery.c:1339
 msgid "Display time remaining in tooltip"
-msgstr "Monstrā tempus reliquum in suggestū"
+msgstr "Ostende tempus reliquum in suggestū"
 
 #: ../panel-plugin/battery.c:1342
 msgid "_Display"
-msgstr "_Monstra"
+msgstr "_Ostende"
 
 #: ../panel-plugin/battery.c:1389 ../panel-plugin/battery.desktop.in.h:2
 msgid "Show and monitor the battery status"
-msgstr "Monstrā et observā statum pīlae"
+msgstr "Ostende et observā statum pīlae"

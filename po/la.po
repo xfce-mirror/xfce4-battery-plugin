@@ -23,7 +23,7 @@ msgstr "(Nulla pīla, FA adest)"
 
 #: ../panel-plugin/battery.c:346
 msgid "(Charging from AC)"
-msgstr "Pīla ex FA onerātur"
+msgstr "(Pīla onerātur, FA adest)"
 
 #: ../panel-plugin/battery.c:346
 msgid "(AC on-line)"
@@ -76,7 +76,7 @@ msgstr "Sēlige mandātum"
 #: ../panel-plugin/battery.c:1082
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "URL sequēns aperīrī nōn potest: %s"
+msgstr "URL aperīrī nōn potest: %s"
 
 #: ../panel-plugin/battery.c:1114 ../panel-plugin/battery.desktop.in.h:1
 msgid "Battery Monitor"
@@ -100,7 +100,7 @@ msgstr "Pīla satis onerāta:"
 
 #: ../panel-plugin/battery.c:1171
 msgid "Battery low:"
-msgstr "Pīla parum vacua:"
+msgstr "Pīla parum onerāta:"
 
 #: ../panel-plugin/battery.c:1185
 msgid "Battery critical:"
@@ -112,11 +112,11 @@ msgstr "Colorēs _virgae"
 
 #: ../panel-plugin/battery.c:1210
 msgid "Low percentage:"
-msgstr "Centēsima pars exigua:"
+msgstr "Līmen inferius (%):"
 
 #: ../panel-plugin/battery.c:1224
 msgid "Low battery action:"
-msgstr "Actiō ob pīlam paene vacuam:"
+msgstr "Actiō cum pīla parum onerāta est:"
 
 #: ../panel-plugin/battery.c:1231 ../panel-plugin/battery.c:1279
 msgid "Do nothing"
@@ -144,7 +144,7 @@ msgstr "Līmen discrīminis (%):"
 
 #: ../panel-plugin/battery.c:1272
 msgid "Critical battery action:"
-msgstr "Actiō in discrīmine pīlae:"
+msgstr "Actiō cum pīla paene vacua est:"
 
 #: ../panel-plugin/battery.c:1302
 msgid "Levels and _actions"
@@ -164,7 +164,7 @@ msgstr "Ostende virgam"
 
 #: ../panel-plugin/battery.c:1324
 msgid "Display percentage"
-msgstr "Ostende centēsimam partem"
+msgstr "Ostende gradum pīlae (%)"
 
 #: ../panel-plugin/battery.c:1327
 msgid "Display time"
@@ -176,11 +176,11 @@ msgstr "Ostende statum ēlectricum"
 
 #: ../panel-plugin/battery.c:1333
 msgid "Hide time/percentage when full"
-msgstr "Cēlā tempus/centēsimam partem, cum pīla plēna est"
+msgstr "Cēlā tempus et gradum (%), cum pīla plēna est"
 
 #: ../panel-plugin/battery.c:1336
 msgid "Display percentage in tooltip"
-msgstr "Ostende centēsimam partem in suggestū"
+msgstr "Ostende gradum pīlae (%) in suggestū"
 
 #: ../panel-plugin/battery.c:1339
 msgid "Display time remaining in tooltip"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-19 01:16+0200\n"
+"POT-Creation-Date: 2023-05-30 00:52+0200\n"
 "PO-Revision-Date: 2013-07-03 18:48+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009,2016,2019-2020\n"
 "Language-Team: Kazakh (http://app.transifex.com/xfce/xfce-panel-plugins/language/kk/)\n"
@@ -20,11 +20,11 @@ msgstr ""
 
 #: ../panel-plugin/battery.c:344
 msgid "(No battery, AC on-line)"
-msgstr "(Батарея жоқ, электр желісі)"
+msgstr "(Батарея жоқ, электр желісіне қосылған)"
 
 #: ../panel-plugin/battery.c:346
 msgid "(Charging from AC)"
-msgstr "(Электр желісінен зарядталу)"
+msgstr "(Электр желісінен зарядталуда)"
 
 #: ../panel-plugin/battery.c:346
 msgid "(AC on-line)"
@@ -48,19 +48,19 @@ msgstr "%d%% қалды"
 #: ../panel-plugin/battery.c:362
 #, c-format
 msgid "AC off-line"
-msgstr "Электр желісінде емес"
+msgstr "Электр желісіне қосылмаған"
 
 #: ../panel-plugin/battery.c:445
 msgid ""
 "WARNING: Your battery has reached critical status. You should plug in or "
 "shutdown your computer now to avoid possible data loss."
-msgstr "Ескерту: Батареяның заряд шамасы критикалық мәніне жетті. Ақпаратты жоғалтпас үшін компьютеріңізді электр желісіне қосыңыз не өшіріңіз."
+msgstr "Ескерту: батарея заряды критикалық деңгейге жетті. Деректерді жоғалтпау үшін компьютерді дереу электр желісіне қосыңыз немесе сөндіріңіз."
 
 #: ../panel-plugin/battery.c:464
 msgid ""
 "WARNING: Your battery is running low. You should consider plugging in or "
 "shutting down your computer soon to avoid possible data loss."
-msgstr "Ескерту: Батареяның заряд шамасы аз мәніне жетті. Ақпаратты жоғалтпас үшін компьютеріңізді электр желісіне қосыңыз не өшіріңіз."
+msgstr "Ескерту: батарея заряды аз қалды. Деректерді жоғалтпау үшін компьютерді жақын арада электр желісіне қосқан немесе сөндірген жөн."
 
 #: ../panel-plugin/battery.c:505
 msgid "Battery"
@@ -68,16 +68,16 @@ msgstr "Батарея"
 
 #: ../panel-plugin/battery.c:988
 msgid "Select file"
-msgstr "Файлды таңдаңыз"
+msgstr "Файлды таңдау"
 
 #: ../panel-plugin/battery.c:1029
 msgid "Select command"
-msgstr "Команданы таңдаңыз"
+msgstr "Команданы таңдау"
 
 #: ../panel-plugin/battery.c:1082
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url-ды ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #: ../panel-plugin/battery.c:1114 ../panel-plugin/battery.desktop.in.h:1
 msgid "Battery Monitor"
@@ -93,7 +93,7 @@ msgstr "Кө_мек"
 
 #: ../panel-plugin/battery.c:1143
 msgid "On AC:"
-msgstr "Эл. желісінде:"
+msgstr "Электр желісіне қосылғанда:"
 
 #: ../panel-plugin/battery.c:1157
 msgid "Battery high:"
@@ -117,11 +117,11 @@ msgstr "Төмен заряд:"
 
 #: ../panel-plugin/battery.c:1224
 msgid "Low battery action:"
-msgstr "Аз батарея әрекеті:"
+msgstr "Заряд азайғанда орындалатын әрекет:"
 
 #: ../panel-plugin/battery.c:1231 ../panel-plugin/battery.c:1279
 msgid "Do nothing"
-msgstr "Ешнәрсе жасамау"
+msgstr "Ештеңе істемеу"
 
 #: ../panel-plugin/battery.c:1232 ../panel-plugin/battery.c:1280
 msgid "Display a warning message"
@@ -145,7 +145,7 @@ msgstr "Критикалық заряд:"
 
 #: ../panel-plugin/battery.c:1272
 msgid "Critical battery action:"
-msgstr "Критикалық батарея әрекеті:"
+msgstr "Заряд критикалық деңгейге жеткенде орындалатын әрекет:"
 
 #: ../panel-plugin/battery.c:1302
 msgid "Levels and _actions"
@@ -153,7 +153,7 @@ msgstr "Деңгейлер мен әре_кеттер"
 
 #: ../panel-plugin/battery.c:1315
 msgid "Display label"
-msgstr "Атауын көрсету"
+msgstr "Жапсырманы көрсету"
 
 #: ../panel-plugin/battery.c:1318
 msgid "Display icon"
@@ -165,7 +165,7 @@ msgstr "Бағанды көрсету"
 
 #: ../panel-plugin/battery.c:1324
 msgid "Display percentage"
-msgstr "Пайыз өлшемін көрсету"
+msgstr "Пайызды көрсету"
 
 #: ../panel-plugin/battery.c:1327
 msgid "Display time"
@@ -173,19 +173,19 @@ msgstr "Уақытын көрсету"
 
 #: ../panel-plugin/battery.c:1330
 msgid "Display power"
-msgstr "Ток көзін көрсету"
+msgstr "Қуат көзін көрсету"
 
 #: ../panel-plugin/battery.c:1333
 msgid "Hide time/percentage when full"
-msgstr "Батарея толық кезінде уақыт/пайыз шамаларын жасыру"
+msgstr "Батарея толық зарядталғанда уақыт пен пайызды жасыру"
 
 #: ../panel-plugin/battery.c:1336
 msgid "Display percentage in tooltip"
-msgstr "Пайыз шамасын көмексөз түрінде көрсету"
+msgstr "Пайызды қалқымалы кеңесте көрсету"
 
 #: ../panel-plugin/battery.c:1339
 msgid "Display time remaining in tooltip"
-msgstr "Қалған уақыт шамасын көмексөз түрінде көрсету"
+msgstr "Қалған уақытты қалқымалы кеңесте көрсету"
 
 #: ../panel-plugin/battery.c:1342
 msgid "_Display"
@@ -193,4 +193,4 @@ msgstr "Көр_сету"
 
 #: ../panel-plugin/battery.c:1389 ../panel-plugin/battery.desktop.in.h:2
 msgid "Show and monitor the battery status"
-msgstr "Батарея қалпын көрсету және бақылау"
+msgstr "Батареяның қалып-күйін көрсету және бақылау"

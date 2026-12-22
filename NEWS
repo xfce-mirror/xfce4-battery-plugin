@@ -1,3 +1,38 @@
+1.2.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix strcmp_explicit_comparison
+- Use xfce_panel_gtk_show_about_dialog if available
+- Fix uninitialized struct field
+- Remove extra call to smc_read
+- scan-build: Fix core.uninitialized.UndefReturn
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix invalidscanf
+- cppcheck: Fix allocaCalled
+- cppcheck: Fix nullPointerOutOfMemory
+- cppcheck: Fix redundantAssignment
+- cppcheck: Fix shadowVariable
+- cppcheck: Fix unusedVariable
+- cppcheck: Fix arrayIndexOutOfBoundsCond
+- cppcheck: Fix zerodivcond
+- cppcheck: Fix duplicateBreak
+- Do not compare gboolean to TRUE or FALSE
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix use_g_strlcpy
+- build: Bump min required versions
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Remove also #include <config.h>
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- Translation Updates:
+  Czech, Georgian, Kazakh, Lao, Latin, Latvian, Slovenian, Uyghur
+
 1.2.0 (2025-05-19)
 =====
 Meson has been added as a build system in this release, and the
